@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>加拿大28 · 简明指南</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #faf8f5;
+            font-family: 'Segoe UI', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+            color: #2e2b27;
+            line-height: 1.7;
+            padding: 0 1rem;
+        }
+        .wrapper {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 2.5rem 1rem 3rem;
+        }
+        /* hero 横幅 */
+        .hero {
+            background: #e8e0d5;
+            border-radius: 28px 28px 12px 12px;
+            padding: 3rem 2rem 2.2rem;
+            margin-bottom: 2.8rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            position: relative;
+        }
+        .hero h1 {
+            font-size: 2.4rem;
+            font-weight: 500;
+            letter-spacing: 2px;
+            color: #2b2520;
+            margin-bottom: 0.6rem;
+            line-height: 1.2;
+        }
+        .hero .sub {
+            font-size: 1.1rem;
+            color: #5c5148;
+            border-left: 4px solid #b3a492;
+            padding-left: 1rem;
+            margin-top: 0.5rem;
+            font-weight: 350;
+        }
+        .hero .meta-tag {
+            position: absolute;
+            right: 1.5rem;
+            bottom: 1rem;
+            font-size: 0.75rem;
+            color: #8e8176;
+            background: #f0eae3;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+        }
+        /* 卡片式段落 */
+        .section-card {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 2rem 2rem 1.8rem;
+            margin-bottom: 1.8rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            border: 1px solid #ede8e1;
+        }
+        .section-card h2 {
+            font-size: 1.5rem;
+            font-weight: 450;
+            color: #3c342d;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e2d9cf;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        .section-card p {
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+        .section-card p:last-child {
+            margin-bottom: 0;
+        }
+        /* 引用块 / 提示框 */
+        .insight-box {
+            background: #f4efe9;
+            border-left: 6px solid #b3a088;
+            border-radius: 12px;
+            padding: 1.2rem 1.5rem;
+            margin: 1.5rem 0 1rem;
+            font-size: 0.98rem;
+            color: #3d352e;
+        }
+        .insight-box strong {
+            color: #5a4a3b;
+        }
+        .tip-box {
+            background: #eef0e6;
+            border-radius: 16px;
+            padding: 1rem 1.5rem;
+            margin: 1.2rem 0;
+            border: 1px solid #d6d9c9;
+            font-size: 0.95rem;
+        }
+        .tip-box::before {
+            content: "📌 访问提醒";
+            display: block;
+            font-weight: 500;
+            color: #4d6b4d;
+            margin-bottom: 0.25rem;
+            letter-spacing: 0.5px;
+        }
+        /* faq 摘要样式 */
+        .faq-mini {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin: 1.2rem 0 0.5rem;
+        }
+        .faq-mini-item {
+            background: #f3eee8;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            color: #4f443b;
+            border: 1px solid #ddd5cb;
+        }
+        .faq-mini-item span {
+            font-weight: 500;
+            color: #2b2520;
+        }
+        /* 页尾 */
+        .footer-note {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #ddd6cd;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #73675c;
+        }
+        .footer-note a {
+            color: #5a4a3b;
+            text-decoration: none;
+            border-bottom: 1px dotted #b3a088;
+        }
+        .footer-note a:hover {
+            border-bottom-style: solid;
+            color: #2b2520;
+        }
+        /* 响应式 */
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            .hero {
+                padding: 2rem 1.2rem 1.8rem;
+            }
+            .section-card {
+                padding: 1.5rem 1.2rem;
+            }
+            .wrapper {
+                padding: 1.5rem 0.2rem 2rem;
+            }
+            .insight-box {
+                padding: 1rem 1.2rem;
+            }
+        }
+        @media (max-width: 420px) {
+            .hero .sub {
+                font-size: 0.95rem;
+            }
+            .faq-mini-item {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="wrapper">
+
+    <!-- hero 横幅 -->
+    <div class="hero">
+        <h1>加拿大28 · 简明指南</h1>
+        <div class="sub">从数字排列到访问提醒 —— 一份认真整理的说明</div>
+        <div class="meta-tag">专题 · 入门</div>
+    </div>
+
+    <!-- 第一部分：背景与简要说明 -->
+    <div class="section-card">
+        <h2>背景与定位</h2>
+        <p><strong>加拿大28</strong> 是一种基于数字排列的参考模式，常被用作数据观察与逻辑推演的练习场景。它本身不涉及任何金融或投机属性，更多是作为一种思维训练或统计样本出现在爱好者的讨论中。</p>
+        <p>许多初学者在接触这一概念时，容易混淆信息渠道。因此，我们整理了这份专题页，从基础逻辑出发，帮助读者建立清晰的认知框架。所有内容均围绕客观描述与访问指引展开。</p>
+        <div class="insight-box">
+            <strong>一句话概括：</strong> 它像一面镜子，反映的是排列与概率的基础逻辑，而非预测或承诺。
+        </div>
+    </div>
+
+    <!-- 第二部分：三个自然特点 / 场景（非模板化章节） -->
+    <div class="section-card">
+        <h2>三个常见观察角度</h2>
+        <p><strong>① 数字分布与统计</strong> —— 许多爱好者会将历史数据整理成表格，观察数字出现的频率与间隔。这本质上是一种统计游戏，类似掷骰子或抽牌的概率实验。</p>
+        <p><strong>② 策略推演与记录</strong> —— 有人喜欢用简单的加减或排列方式模拟推演，并记录自己的判断过程。这更像是自我逻辑训练，而非外部建议。</p>
+        <p><strong>③ 社区交流与信息筛选</strong> —— 在网上，围绕 <a href="https://cn-web-ca28.com">加拿大28</a> 的讨论区或博客并不少见。关键在于分辨哪些是客观分享，哪些是主观推测。保持独立思考是浏览这类话题的前提。</p>
+        <div class="tip-box">
+            访问任何相关网站时，建议先观察其内容风格：是偏向数据整理，还是带有引导性的表述。保持注意力的清醒，比任何技巧都重要。
+        </div>
+    </div>
+
+    <!-- 第三部分：访问提醒 + FAQ 摘要 -->
+    <div class="section-card">
+        <h2>访问提示与常见疑问</h2>
+        <p>当你打算浏览与 <strong>加拿大28</strong> 相关的页面时，可以留意以下几点：</p>
+        <ul style="margin-left: 1.5rem; margin-bottom: 1rem; list-style-type: '· '; color: #4a4038;">
+            <li>确认页面是否清晰标注了信息来源或数据截止日期。</li>
+            <li>避免在未了解基础规则前，轻信任何“高成功率”的描述。</li>
+            <li>将这类内容视为数字游戏或逻辑谜题，保持轻松心态。</li>
+        </ul>
+        <p>下面是一些读者常问的要点（摘要形式）：</p>
+        <div class="faq-mini">
+            <div class="faq-mini-item"><span>Q：</span> 需要注册或付费吗？</div>
+            <div class="faq-mini-item"><span>A：</span> 正规的整理类网站无需付费，注意识别。</div>
+            <div class="faq-mini-item"><span>Q：</span> 数据有规律吗？</div>
+            <div class="faq-mini-item"><span>A：</span> 从概率看，每次独立，历史不干预未来。</div>
+            <div class="faq-mini-item"><span>Q：</span> 适合新手吗？</div>
+            <div class="faq-mini-item"><span>A：</span> 适合，建议从观察和记录开始。</div>
+        </div>
+        <p style="margin-top: 1rem;">如果你希望查看一份长期更新的数据整理页面，可以前往 <a href="https://cn-web-ca28.com">加拿大28</a> 站点浏览。那里提供基础的排列参考和社区讨论索引。请根据自身判断筛选信息。</p>
+    </div>
+
+    <!-- 页尾 -->
+    <div class="footer-note">
+        <p>本页为专题介绍 · 内容基于公开信息整理 · 不构成任何建议</p>
+        <p style="margin-top: 0.3rem; font-size: 0.85rem; color: #92877b;">© 2025 · 仅作信息展示与访问指引</p>
+    </div>
+
+</div>
+</body>
+</html>
